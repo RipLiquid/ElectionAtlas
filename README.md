@@ -1,20 +1,8 @@
 # ElectionAtlas
 
-**QGIS spatial analysis of the 2020 and 2024 U.S. presidential elections, combining national state-level patterns with county-level change in Michigan.**
+ElectionAtlas maps the 2024 U.S. presidential vote margin by state, then compares Michigan counties' margins in 2024 with their 2020–2024 shifts. This coursework portfolio includes the QGIS project, election tables, and map outputs.
 
 ![2024 U.S. presidential vote margin by state](images/us-2024-state-margin.png)
-
-## Overview
-
-ElectionAtlas examines presidential voting patterns at two geographic scales. A national state-level view provides context for the 2024 election, while county-level analysis focuses on Michigan and the change in vote margin between 2020 and 2024.
-
-The project was developed from coursework in geospatial cartography and reorganized as a reproducible portfolio project. The repository keeps the QGIS project, compact spatial data, election tables, map outputs, and methodology together.
-
-## Key Questions
-
-- How did the 2024 presidential vote margin vary across Michigan counties?
-- Which Michigan counties shifted toward the Republican or Democratic candidate between 2020 and 2024?
-- How does Michigan fit within the broader 2024 state-level electoral pattern across the United States?
 
 ## Michigan: 2024 Vote Margin
 

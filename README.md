@@ -73,11 +73,7 @@ ElectionAtlas/
 
 ## Open the QGIS Project
 
-1. Clone or download this repository.
-2. Open `project/election-atlas.qgz` in QGIS 3.x.
-3. The project uses relative paths to the packaged `data/` directory.
-
-The vector boundaries are stored in a GeoPackage instead of a collection of shapefile components to keep the repository compact and portable.
+Clone or extract the repository and open [project/election-atlas.qgz](project/election-atlas.qgz) in QGIS 3.x. Keep the folder structure intact so relative paths can resolve the [boundary GeoPackage](data/election_boundaries.gpkg) and the Michigan county and U.S. state election CSVs in [data/](data/).
 
 ## Data Sources
 
